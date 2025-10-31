@@ -1,0 +1,12 @@
+@include('templates.header')
+@include('templates.navbar')
+
+<div class="content">
+    <div class="container mt-3">
+    <h1>{{ $title }}</h1>
+        @yield('content')
+    </div>
+
+</div>
+
+@include('templates.footer')
